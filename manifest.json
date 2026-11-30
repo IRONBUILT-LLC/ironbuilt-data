@@ -158,13 +158,13 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.11.30-dev-iro143-cain",
+      "version": "2026.11.30-dev-iro143-cain-clean",
       "provenance": "Reviewed Warhammer Legends datasheets for 11th edition and the Crucible of Champions builder graph. Add-on to the 11th Edition dataset.",
       "extends": "wh40k-11e",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/894ae96152809b37b2e9921131da5ac91a3b7c2b/datasets/wh40k-11e-legends.json",
-      "sha256": "66a647a37be22cc70ee3bde1a204e125f22e6fa31e034de9f15da265896d321e",
-      "bytes": 11887219,
-      "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/894ae96152809b37b2e9921131da5ac91a3b7c2b/datasets/wh40k-11e-legends-audit.json"
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/76c277685c51fc32742ff2472f30776b1380c494/datasets/wh40k-11e-legends.json",
+      "sha256": "2a7ed3000ef51ac0475a680f361ea6a150e96b8e4f4e6061158c1d06a2e8399f",
+      "bytes": 11887026,
+      "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/76c277685c51fc32742ff2472f30776b1380c494/datasets/wh40k-11e-legends-audit.json"
     },
     {
       "id": "wh40k-11e-titans",
