@@ -146,10 +146,10 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.11.30-dev-iro144-visarch",
+      "version": "2026.11.30-dev-iro157-predator",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/ab1aec4eb26c130b2080e2df8db1409381bbdbdd/datasets/wh40k-11e.json",
-      "sha256": "747172f19567ff7e9278132505b76da80fc7dacfdb38e743806e496976325bae",
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/fd366815b6ff4992ed8419e7083f416736eb6bcd/datasets/wh40k-11e.json",
+      "sha256": "d5d7040890578c28323e9538d30b69f0eaca6c21eb38a563b48b392836f138a1",
       "bytes": 4964496
     },
     {
