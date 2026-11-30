@@ -78,11 +78,11 @@
       "game": "wh40k",
       "edition": "10e",
       "schema": 1,
-      "version": "2026.11.16-nemesis-a4a06d42",
+      "version": "2026.11.30-dev-crucible-10e",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/1877ebc202e454386dcd7c3079c951951613c846/datasets/wh40k-10e.json",
-      "sha256": "a83df56538d6fb3d6023f1859e815317a54334bcb1662c50132c2f2c7c3fb39c",
-      "bytes": 3708892
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/ef10fc93c8fc3fc3d0ba64dd502673686a9b2ecb/datasets/wh40k-10e.json",
+      "sha256": "a0a83e011ddc1e4401f57dfd4d7458c27604bed4cf5c711b5209fda2102a3484",
+      "bytes": 5591775
     },
     {
       "id": "trench-crusade-living",
