@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.11.25-dev-iro132-watch-master",
+      "version": "2026.11.30-dev-iro144-visarch",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/4e2791175fd5f0313b0f1afcc3399bd2f9378aa3/datasets/wh40k-11e.json",
-      "sha256": "35f8b6b3132b598789e311d9119d5cd0f6156ff546f4627abef23f92caec59b0",
-      "bytes": 4964482
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/ab1aec4eb26c130b2080e2df8db1409381bbdbdd/datasets/wh40k-11e.json",
+      "sha256": "747172f19567ff7e9278132505b76da80fc7dacfdb38e743806e496976325bae",
+      "bytes": 4964496
     },
     {
       "id": "wh40k-11e-legends",
