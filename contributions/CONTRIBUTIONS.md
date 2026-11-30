@@ -70,3 +70,7 @@ Anonymous community report: Iron Daily displayed the older melee Strength 5 prof
 ## 2026-11-17 - Age of Sigmar October reconciliation (Dev only)
 
 Anonymous community request: align existing AoS builder data with the official October 28, 2026 Battle Profiles and Rules Updates. Corrected 17 point entries across 14 unit types, selected champion/keyword/Ogor references, current Handbook labelling, and Mancrusher-led regiments for Matriarch's Mob/Stomper Tribe. [Data correction f4ae5f2](https://github.com/IRONBUILT-LLC/ironbuilt-data/commit/f4ae5f2943341a79475933f7955bdd928a414b9c); exact official URLs, hashes, pages and limits are in `datasets/aos-4.audit.json`. The pinned BSData baseline remains 6909c140; this is an explicit official-source overlay. Khazalite Holds, absent White Dwarf additions, full legality and play tools are not claimed. Production unchanged.
+
+## 2026-11-30 - Ciaphas Cain Leader attachments (Dev only)
+
+Anonymous community report: the Leader badge did not expose attachment options. Added the five 11e bodyguards documented by [Wahapedia Legends](https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Ciaphas-Cain) and corroborated by New Recruit 11e. The official v1.3 card lists Leader without targets. Rules and points elsewhere are unchanged. [Data correction](https://github.com/IRONBUILT-LLC/ironbuilt-data/commit/894ae96152809b37b2e9921131da5ac91a3b7c2b).
