@@ -78,11 +78,11 @@
       "game": "wh40k",
       "edition": "10e",
       "schema": 1,
-      "version": "2026.11.15-2231-bb4b1a3a",
+      "version": "2026.12.02-stable-crucible-10e",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/0f0ec4012c9380bd795832f9e14d2d66f03975b8/datasets/wh40k-10e.json",
-      "sha256": "79f7853e2725b0ef3b2174f9cc44c8b263642ca891719abf601e5dd3d9ca1605",
-      "bytes": 3828038
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/1a526306f640fc6155e3008772657a320db85237/datasets/wh40k-10e.json",
+      "sha256": "129809185faf23b06f1ea29f21c1ab811c5b49c8d1419b48ddee892c88b9c748",
+      "bytes": 5472638
     },
     {
       "id": "wh40k-11e",
