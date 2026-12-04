@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.04-dev-yarrick-stompa",
+      "version": "2026.12.04-dev-legionnaires-clean",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/61aa7ed5dacc5d35e9725607157d9a911cf6c232/datasets/wh40k-11e.json",
-      "sha256": "290947d90a08b8902da70048ab5d52ae00dad16c2e9159bf3c571002bd95a5ee",
-      "bytes": 4970521
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/6dff1b8800bf4310b17c7f42c50d6fa2687c6d5f/datasets/wh40k-11e.json",
+      "sha256": "f135fdafa1d66ddbab53f8b5c39bea33abf8afd641fc3fb0a20695cea3af7887",
+      "bytes": 4970327
     },
     {
       "id": "wh40k-11e-legends",
