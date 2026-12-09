@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.09-0945-07450bfe",
+      "version": "2026.12.09-1029-guard-recon",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8832e9db155a6800d7c0c886e1ab89c92383a0b9/datasets/wh40k-11e.json",
-      "sha256": "6c7a16f7c424a45eae151f0dff593150a103f5191ce7ba97c89978066d4617f7",
-      "bytes": 4979537
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/4e04521d52f99caf29c51f6b50f8d182c466c6f0/datasets/wh40k-11e.json",
+      "sha256": "eb712d637dfd4d3bfd5936f8ca25b5aff7dc83806e709c91a853e88ccfd3ac4b",
+      "bytes": 4979555
     },
     {
       "id": "wh40k-11e-legends",
