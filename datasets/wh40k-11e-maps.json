@@ -4,9 +4,9 @@
  "game": "wh40k",
  "edition": "11e",
  "name": "Warhammer 40,000 - 11th Edition - Deployment Maps",
- "version": "2026.09.19-1445-community",
+ "version": "2026.12.09-event-companion-v1.4",
  "provenance": "Community-derived dataset. Deployment layouts per the Warhammer 40,000 Event Companion. All map layouts and imagery are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation for personal use — not affiliated with, licensed by, or endorsed by Games Workshop.",
- "note": "Deployment layouts from the WH40k Event Companion (pp. 9-53): 15 disposition matchups x 3 layouts (A/B/C). Matchups are stored directionally (attacker/defender) but should be matched unordered. `image` is a pinned CDN URL. Re-extracted from the August 2026 Event Companion after the balance update; matchup/mission/layout mapping verified unchanged against the previous edition, artwork replaced wholesale. Images 1280x1811.",
+ "note": "Event Companion v1.4 (December 9, 2026): 26 recut maps use the independently versioned drawings. The other 19 layouts, map key, and mission assignments retain the previous references.",
  "key": {
   "file": "_key.jpg",
   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/_key.jpg"
@@ -38,7 +38,7 @@
     "mission": "Battlefield Dominance"
    },
    "file": "take-and-hold__take-and-hold__B.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__take-and-hold__B.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__take-and-hold__B.svg"
   },
   {
    "page": 11,
@@ -52,7 +52,7 @@
     "mission": "Battlefield Dominance"
    },
    "file": "take-and-hold__take-and-hold__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__take-and-hold__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__take-and-hold__C.svg"
   },
   {
    "page": 12,
@@ -66,7 +66,7 @@
     "mission": "Unstoppable Force"
    },
    "file": "take-and-hold__purge-the-foe__A.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__purge-the-foe__A.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__purge-the-foe__A.svg"
   },
   {
    "page": 13,
@@ -94,7 +94,7 @@
     "mission": "Unstoppable Force"
    },
    "file": "take-and-hold__purge-the-foe__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__purge-the-foe__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__purge-the-foe__C.svg"
   },
   {
    "page": 15,
@@ -108,7 +108,7 @@
     "mission": "Death Trap"
    },
    "file": "take-and-hold__disruption__A.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__disruption__A.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__disruption__A.svg"
   },
   {
    "page": 16,
@@ -122,7 +122,7 @@
     "mission": "Death Trap"
    },
    "file": "take-and-hold__disruption__B.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__disruption__B.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__disruption__B.svg"
   },
   {
    "page": 17,
@@ -136,7 +136,7 @@
     "mission": "Death Trap"
    },
    "file": "take-and-hold__disruption__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__disruption__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__disruption__C.svg"
   },
   {
    "page": 18,
@@ -164,7 +164,7 @@
     "mission": "Reconnaissance Sweep"
    },
    "file": "take-and-hold__reconnaissance__B.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__reconnaissance__B.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__reconnaissance__B.svg"
   },
   {
    "page": 20,
@@ -178,7 +178,7 @@
     "mission": "Reconnaissance Sweep"
    },
    "file": "take-and-hold__reconnaissance__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__reconnaissance__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__reconnaissance__C.svg"
   },
   {
    "page": 21,
@@ -220,7 +220,7 @@
     "mission": "Secure Asset"
    },
    "file": "take-and-hold__priority-assets__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/take-and-hold__priority-assets__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/take-and-hold__priority-assets__C.svg"
   },
   {
    "page": 24,
@@ -262,7 +262,7 @@
     "mission": "Meatgrinder"
    },
    "file": "purge-the-foe__purge-the-foe__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/purge-the-foe__purge-the-foe__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/purge-the-foe__purge-the-foe__C.svg"
   },
   {
    "page": 27,
@@ -276,7 +276,7 @@
     "mission": "Delaying Action"
    },
    "file": "purge-the-foe__disruption__A.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/purge-the-foe__disruption__A.jpg"
+   "image": "/maps/ironbuilt/v1.4/purge-the-foe__disruption__A.svg"
   },
   {
    "page": 28,
@@ -332,7 +332,7 @@
     "mission": "Triangulation"
    },
    "file": "purge-the-foe__reconnaissance__B.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/purge-the-foe__reconnaissance__B.jpg"
+   "image": "/maps/ironbuilt/v1.4/purge-the-foe__reconnaissance__B.svg"
   },
   {
    "page": 32,
@@ -346,7 +346,7 @@
     "mission": "Triangulation"
    },
    "file": "purge-the-foe__reconnaissance__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/purge-the-foe__reconnaissance__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/purge-the-foe__reconnaissance__C.svg"
   },
   {
    "page": 33,
@@ -360,7 +360,7 @@
     "mission": "Vital Link"
    },
    "file": "purge-the-foe__priority-assets__A.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/purge-the-foe__priority-assets__A.jpg"
+   "image": "/maps/ironbuilt/v1.4/purge-the-foe__priority-assets__A.svg"
   },
   {
    "page": 34,
@@ -388,7 +388,7 @@
     "mission": "Vital Link"
    },
    "file": "purge-the-foe__priority-assets__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/purge-the-foe__priority-assets__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/purge-the-foe__priority-assets__C.svg"
   },
   {
    "page": 36,
@@ -444,7 +444,7 @@
     "mission": "Surveil the Foe"
    },
    "file": "disruption__reconnaissance__A.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/disruption__reconnaissance__A.jpg"
+   "image": "/maps/ironbuilt/v1.4/disruption__reconnaissance__A.svg"
   },
   {
    "page": 40,
@@ -458,7 +458,7 @@
     "mission": "Surveil the Foe"
    },
    "file": "disruption__reconnaissance__B.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/disruption__reconnaissance__B.jpg"
+   "image": "/maps/ironbuilt/v1.4/disruption__reconnaissance__B.svg"
   },
   {
    "page": 41,
@@ -472,7 +472,7 @@
     "mission": "Surveil the Foe"
    },
    "file": "disruption__reconnaissance__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/disruption__reconnaissance__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/disruption__reconnaissance__C.svg"
   },
   {
    "page": 42,
@@ -486,7 +486,7 @@
     "mission": "Extract Relic"
    },
    "file": "disruption__priority-assets__A.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/disruption__priority-assets__A.jpg"
+   "image": "/maps/ironbuilt/v1.4/disruption__priority-assets__A.svg"
   },
   {
    "page": 43,
@@ -500,7 +500,7 @@
     "mission": "Extract Relic"
    },
    "file": "disruption__priority-assets__B.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/disruption__priority-assets__B.jpg"
+   "image": "/maps/ironbuilt/v1.4/disruption__priority-assets__B.svg"
   },
   {
    "page": 44,
@@ -514,7 +514,7 @@
     "mission": "Extract Relic"
    },
    "file": "disruption__priority-assets__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/disruption__priority-assets__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/disruption__priority-assets__C.svg"
   },
   {
    "page": 45,
@@ -528,7 +528,7 @@
     "mission": "Gather Intel"
    },
    "file": "reconnaissance__reconnaissance__A.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/reconnaissance__reconnaissance__A.jpg"
+   "image": "/maps/ironbuilt/v1.4/reconnaissance__reconnaissance__A.svg"
   },
   {
    "page": 46,
@@ -556,7 +556,7 @@
     "mission": "Gather Intel"
    },
    "file": "reconnaissance__reconnaissance__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/reconnaissance__reconnaissance__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/reconnaissance__reconnaissance__C.svg"
   },
   {
    "page": 48,
@@ -612,7 +612,7 @@
     "mission": "Sabotage"
    },
    "file": "priority-assets__priority-assets__A.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/priority-assets__priority-assets__A.jpg"
+   "image": "/maps/ironbuilt/v1.4/priority-assets__priority-assets__A.svg"
   },
   {
    "page": 52,
@@ -640,7 +640,7 @@
     "mission": "Sabotage"
    },
    "file": "priority-assets__priority-assets__C.jpg",
-   "image": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@cda959e1e26e982aa4070aa31e71f716683ab61c/maps/wh40k-11e/priority-assets__priority-assets__C.jpg"
+   "image": "/maps/ironbuilt/v1.4/priority-assets__priority-assets__C.svg"
   }
  ]
 }
