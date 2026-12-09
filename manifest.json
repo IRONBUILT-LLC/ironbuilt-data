@@ -148,7 +148,7 @@
       "schema": 1,
       "version": "2026.12.09-wraithknight-scattershield-dev",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/f6d1ec674f89ba795e15ae54f97afab455e3a82d/datasets/wh40k-11e.json",
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/ca7a51a4879ac7fefae296adaf446bf693d33f57/datasets/wh40k-11e.json",
       "sha256": "8bf750f6e715152a225ff8769c10f41201baa756209e839ac5f14eaacc0ccefc",
       "bytes": 4979550
     },
