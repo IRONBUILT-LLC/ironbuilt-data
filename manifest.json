@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.09-1409-murdermind",
+      "version": "2026.12.09-allied-points-scattershields",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/fe1e8a37beb25ae00e3dba8fe0879da64b64c4ef/datasets/wh40k-11e.json",
-      "sha256": "5eb63ac2a9239468e18258a1907ec1f24af7470ef8fa0924af30778c9bf972c1",
-      "bytes": 4979303
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/339567c383d0e33515b3853deedf6fb10e7578f6/datasets/wh40k-11e.json",
+      "sha256": "4851cd637e09ebbc94c027718acef50e9e639d2f812d045a60a19ec6b08ff6bd",
+      "bytes": 4979524
     },
     {
       "id": "wh40k-11e-legends",
