@@ -30,11 +30,11 @@
       "name": "Warhammer 40,000 - 11th Edition - Deployment Maps",
       "game": "wh40k",
       "edition": "11e",
-      "version": "2026.09.19-1445-community",
+      "version": "2026.12.09-event-companion-v1.4",
       "provenance": "Community-derived dataset. Deployment layouts per the Warhammer 40,000 Event Companion. All map layouts and imagery are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation for personal use - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@e1339f4aa5a521f69fdac446da51b79a5e8ce019/datasets/wh40k-11e-maps.json",
-      "sha256": "74c15397cb44139e55210ec1d1fbcce9d4c74006fad01060dde994d814ad2417",
-      "bytes": 20823
+      "url": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@b01da11184672ec2894e0b28a88b2ba55628c95b/datasets/wh40k-11e-maps.json",
+      "sha256": "f3d14987cf2043f90ccc56607e774ea1112d095609789dae9f2f7f881bda4041",
+      "bytes": 18196
     },
     {
       "id": "wh40k-11e-mfm15",
@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.09-0748-60ed3120",
+      "version": "2026.12.09-0945-07450bfe",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8d2f5b17a74f8652f8d0bebe09f483e2a9356c6d/datasets/wh40k-11e.json",
-      "sha256": "d980790337f5a828338fbd2e2ccd388f1128f81762157b6c591ed07f0683a3fe",
-      "bytes": 4979347
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8832e9db155a6800d7c0c886e1ab89c92383a0b9/datasets/wh40k-11e.json",
+      "sha256": "6c7a16f7c424a45eae151f0dff593150a103f5191ce7ba97c89978066d4617f7",
+      "bytes": 4979537
     },
     {
       "id": "wh40k-11e-legends",
