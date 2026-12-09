@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.09-1029-guard-recon",
+      "version": "2026.12.09-1053-star-engines",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/4e04521d52f99caf29c51f6b50f8d182c466c6f0/datasets/wh40k-11e.json",
-      "sha256": "eb712d637dfd4d3bfd5936f8ca25b5aff7dc83806e709c91a853e88ccfd3ac4b",
-      "bytes": 4979555
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/3bf0acbf3f094c96f64fe38eafa7b576566a451f/datasets/wh40k-11e.json",
+      "sha256": "47f96e086ce8bab9f4eb1a12a783b3519e9c98cddda6acb3d1207b62fb887717",
+      "bytes": 4979523
     },
     {
       "id": "wh40k-11e-legends",
