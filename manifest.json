@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "IRONBUILT community datasets",
-  "updated": "2026-12-05",
+  "updated": "2026-12-09",
   "datasets": [
     {
       "id": "gdf-2025",
@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.05-stable-legionnaires-iro197-198",
+      "version": "2026.12.09-0748-60ed3120",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/0f818d8236e70b3c868f03425f21bdeb0127d59f/datasets/wh40k-11e.json",
-      "sha256": "665dbc0a44eefd74a82317f8ab1c004d2f13c8786c222be073ce3d3dc8a0b3c1",
-      "bytes": 4970353
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8d2f5b17a74f8652f8d0bebe09f483e2a9356c6d/datasets/wh40k-11e.json",
+      "sha256": "d980790337f5a828338fbd2e2ccd388f1128f81762157b6c591ed07f0683a3fe",
+      "bytes": 4979347
     },
     {
       "id": "wh40k-11e-legends",
@@ -102,13 +102,13 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.11.30-stable-iro143-cain",
+      "version": "2026.12.09-0748-60ed3120",
       "provenance": "Reviewed Warhammer Legends datasheets for 11th edition and the Crucible of Champions builder graph. Add-on to the 11th Edition dataset.",
       "extends": "wh40k-11e",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/29663512dcfe9038f34d426d2598e886d9899bdc/datasets/wh40k-11e-legends.json",
-      "sha256": "eab7bdb3ee942256b1b8a1383df9070905f4e0c2c66d247867104174f7ef7f5a",
-      "bytes": 11887024,
-      "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/29663512dcfe9038f34d426d2598e886d9899bdc/datasets/wh40k-11e-legends-audit.json"
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8d2f5b17a74f8652f8d0bebe09f483e2a9356c6d/datasets/wh40k-11e-legends.json",
+      "sha256": "c670e828d03375fee13510eae3ac5daafd8425f91c4afedc00c4f9e208e969f0",
+      "bytes": 11886520,
+      "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8d2f5b17a74f8652f8d0bebe09f483e2a9356c6d/datasets/wh40k-11e-legends-audit.json"
     },
     {
       "id": "wh40k-11e-titans",
@@ -116,11 +116,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.11.16-1609-a8518ba9",
+      "version": "2026.12.09-0748-60ed3120",
       "provenance": "Titan datasheets for 11th edition (Adeptus Titanicus and Titanicus Traitoris). Add-on to the 11th Edition dataset, loaded only when Titans are switched on in Settings.",
       "extends": "wh40k-11e",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/b9e20d5ffb3b5b43f6fb8dbe60c0672e95b2db6d/datasets/wh40k-11e-titans.json",
-      "sha256": "5bca4e566f72589983287a47f682f1369c628009e1610d846b2794b6ba4e1087",
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8d2f5b17a74f8652f8d0bebe09f483e2a9356c6d/datasets/wh40k-11e-titans.json",
+      "sha256": "0a7cfab4ee42110aa588192a1d4ef24f24a051fbe73e36136f979c5be83656ba",
       "bytes": 55534
     },
     {
@@ -128,13 +128,13 @@
       "name": "Warhammer 40,000 - 11th Edition - Mathhammer context",
       "game": "wh40k",
       "edition": "11e",
-      "version": "2026.11.16-1609-a8518ba9",
+      "version": "2026.12.09-0748-60ed3120",
       "provenance": "Mathhammer context table for IronTable: the detachment rules, army rules, auras, stratagem and enhancement effects IRONBUILT Mathhammer offers, as data. Not a game dataset; IRONBUILT does not offer or install it. Rules names and text are the intellectual property of Games Workshop; unofficial and not endorsed by Games Workshop.",
       "hidden": true,
       "extends": "wh40k-11e",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/b9e20d5ffb3b5b43f6fb8dbe60c0672e95b2db6d/datasets/wh40k-11e-context.json",
-      "sha256": "7728305901e6ebb90e6f8cf8174c79dbc1c9adabe784725922d0396dbb3fe9b1",
-      "bytes": 300892
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8d2f5b17a74f8652f8d0bebe09f483e2a9356c6d/datasets/wh40k-11e-context.json",
+      "sha256": "d377f9087f1b85904f82d79abe647539205c491d5efa1b87b63b3cc7e6bc0174",
+      "bytes": 302861
     }
   ]
 }
