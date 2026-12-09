@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.09-1053-star-engines",
+      "version": "2026.12.09-1253-artemis",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/3bf0acbf3f094c96f64fe38eafa7b576566a451f/datasets/wh40k-11e.json",
-      "sha256": "47f96e086ce8bab9f4eb1a12a783b3519e9c98cddda6acb3d1207b62fb887717",
-      "bytes": 4979523
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/1e69c38c6e9366c0f476ce59fa32bd229b6202fd/datasets/wh40k-11e.json",
+      "sha256": "29677f2d2e98023e18a935a4ce2f5295452ae000a28be40864db90b7cebbfc58",
+      "bytes": 4979518
     },
     {
       "id": "wh40k-11e-legends",
