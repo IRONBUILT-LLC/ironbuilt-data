@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.09-1253-artemis",
+      "version": "2026.12.09-1409-murdermind",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/1e69c38c6e9366c0f476ce59fa32bd229b6202fd/datasets/wh40k-11e.json",
-      "sha256": "29677f2d2e98023e18a935a4ce2f5295452ae000a28be40864db90b7cebbfc58",
-      "bytes": 4979518
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/fe1e8a37beb25ae00e3dba8fe0879da64b64c4ef/datasets/wh40k-11e.json",
+      "sha256": "5eb63ac2a9239468e18258a1907ec1f24af7470ef8fa0924af30778c9bf972c1",
+      "bytes": 4979303
     },
     {
       "id": "wh40k-11e-legends",
