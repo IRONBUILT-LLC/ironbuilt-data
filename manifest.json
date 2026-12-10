@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.10-neurotyrant-wargear-fixes",
+      "version": "2026.12.10-squiggoth",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/161bbfbaa8cb5df67b843ab7af688807db17008e/datasets/wh40k-11e.json",
-      "sha256": "d1540354e27e34babdeef1b6ceb9ffa5b2ff5fddc630233cd8f0ac67c8ea992b",
-      "bytes": 4979543
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/5e0e8e92b95c69331481e2daa3abb3e6374bfc7e/datasets/wh40k-11e.json",
+      "sha256": "84339bc508fc6d2b297f031b0cb6372c94b6c05ee276943100752c40bddb2d59",
+      "bytes": 4978988
     },
     {
       "id": "wh40k-11e-legends",
