@@ -4,7 +4,7 @@
   "game": "wh40k",
   "edition": "11e",
   "name": "Warhammer 40,000 - 11th Edition - Missions",
-  "version": "2026.10.02-triangulation-action",
+  "version": "2026.12.10-determined-acquisition-versioned",
   "provenance": "Community-derived dataset. Warhammer 40,000 primary and secondary mission rules, names, and scoring are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation for personal use — not affiliated with, licensed by, or endorsed by Games Workshop.",
   "primaries": {
     "note": "DIRECTIONAL: matrix[YOURS][OPPONENTS] gives the first side's primary mission. Each cell: {mission, setup?, score:[{when, items:[{vp,text}]}], action?}.",
@@ -937,7 +937,43 @@
           "action": "Sabotage — Shooting phase: a unit in range of an objective (excl. home), each at a different objective; completes if it controls it."
         }
       }
-    }
+    },
+    "currentCards": {
+      "dec9-da": {
+        "Take and Hold": {
+          "Disruption": {
+            "mission": "Determined Acquisition",
+            "score": [
+              {
+                "when": "End of your turn",
+                "items": [
+                  {
+                    "vp": "2",
+                    "text": "control at least one non-home objective you did not control at the start of your turn"
+                  }
+                ]
+              },
+              {
+                "when": "R2+ (end of your Command phase; end of your turn in round 5)",
+                "items": [
+                  {
+                    "vp": "3",
+                    "text": "per non-home objective you control"
+                  },
+                  {
+                    "vp": "+3",
+                    "text": "for each of those objectives in enemy territory",
+                    "counter": true,
+                    "maxFromItem": 0
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "currentRevision": "dec9-da"
   },
   "secondaries": {
     "note": "type \"Fixed / Tactical\" cards carry both scorings; \"Tactical\" cards carry one. Each tier: {mode, when, max?, items:[{vp,text}]}.",
