@@ -19,11 +19,11 @@
       "name": "Warhammer 40,000 - 11th Edition - Missions",
       "game": "wh40k",
       "edition": "11e",
-      "version": "2026.10.02-triangulation-action",
+      "version": "2026.12.09-determined-acquisition-v1.4",
       "provenance": "Community-derived dataset. Warhammer 40,000 primary and secondary mission rules, names, and scoring are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation for personal use - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@967d69dcbca7493095ea0b33198589c0599fc3db/datasets/wh40k-11e-missions.json",
-      "sha256": "938ece6534d13c50b9eeafe254ce9c489ab458c5481fb727f6c8e36f7355150d",
-      "bytes": 39922
+      "url": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@9a9bfe1ea02e0b3fbb8fcfbbf1e94ccd89eb2711/datasets/wh40k-11e-missions.json",
+      "sha256": "13a0bdc727b86e2751a53795f9a592f945c0fdbd39711e5104bdf247e7baefae",
+      "bytes": 40000
     },
     {
       "id": "wh40k-11e-maps",
