@@ -4,7 +4,7 @@
   "game": "wh40k",
   "edition": "11e",
   "name": "Warhammer 40,000 - 11th Edition - Missions",
-  "version": "2026.10.02-triangulation-action",
+  "version": "2026.12.09-determined-acquisition-v1.4",
   "provenance": "Community-derived dataset. Warhammer 40,000 primary and secondary mission rules, names, and scoring are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation for personal use — not affiliated with, licensed by, or endorsed by Games Workshop.",
   "primaries": {
     "note": "DIRECTIONAL: matrix[YOURS][OPPONENTS] gives the first side's primary mission. Each cell: {mission, setup?, score:[{when, items:[{vp,text}]}], action?}.",
@@ -85,20 +85,20 @@
               "items": [
                 {
                   "vp": "2",
-                  "text": "per objective you control that you didn't control at start of turn (excl. home)"
+                  "text": "control at least one non-home objective you did not control at the start of your turn"
                 }
               ]
             },
             {
-              "when": "R2+ (Cmd phase / R5)",
+              "when": "R2+ (end of your Command phase; end of your turn in round 5)",
               "items": [
                 {
                   "vp": "3",
-                  "text": "per objective you control"
+                  "text": "per non-home objective you control"
                 },
                 {
                   "vp": "+3",
-                  "text": "for each within enemy territory",
+                  "text": "for each of those objectives in enemy territory",
                   "counter": true,
                   "maxFromItem": 0
                 }
