@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.09-wraithknight-scattershield-dev",
+      "version": "2026.12.09-squiggoth-11e-dev",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/ca7a51a4879ac7fefae296adaf446bf693d33f57/datasets/wh40k-11e.json",
-      "sha256": "8bf750f6e715152a225ff8769c10f41201baa756209e839ac5f14eaacc0ccefc",
-      "bytes": 4979550
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/e7bd56357b1e724d0d04fb8dd01b6a437e31e1cb/datasets/wh40k-11e.json",
+      "sha256": "b1d215996496b7e459b0e01317d60235822370d9304a5de1f70f9870f9bf1069",
+      "bytes": 4978998
     },
     {
       "id": "wh40k-11e-legends",
