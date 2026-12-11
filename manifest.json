@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.10-squiggoth",
+      "version": "2026.12.11-stable-reviewed-fixes",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/5e0e8e92b95c69331481e2daa3abb3e6374bfc7e/datasets/wh40k-11e.json",
-      "sha256": "84339bc508fc6d2b297f031b0cb6372c94b6c05ee276943100752c40bddb2d59",
-      "bytes": 4978988
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/368e31bd6f696e37c0f813946533fdea127b0ea2/datasets/wh40k-11e.json",
+      "sha256": "ce00ed8a0010b52d9bda54bbd7488d448611eb072742b401132b8f65e646913a",
+      "bytes": 4978982
     },
     {
       "id": "wh40k-11e-legends",
@@ -102,12 +102,12 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.09-0748-60ed3120",
+      "version": "2026.12.11-stable-reviewed-fixes",
       "provenance": "Reviewed Warhammer Legends datasheets for 11th edition and the Crucible of Champions builder graph. Add-on to the 11th Edition dataset.",
       "extends": "wh40k-11e",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8d2f5b17a74f8652f8d0bebe09f483e2a9356c6d/datasets/wh40k-11e-legends.json",
-      "sha256": "c670e828d03375fee13510eae3ac5daafd8425f91c4afedc00c4f9e208e969f0",
-      "bytes": 11886520,
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/368e31bd6f696e37c0f813946533fdea127b0ea2/datasets/wh40k-11e-legends.json",
+      "sha256": "822677b80a12f42079b2b3953d72e1412d78ef4693329aacb0a6dd32d8403559",
+      "bytes": 11887496,
       "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8d2f5b17a74f8652f8d0bebe09f483e2a9356c6d/datasets/wh40k-11e-legends-audit.json"
     },
     {
