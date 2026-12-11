@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.11-dev-gameplay-reports",
+      "version": "2026.12.11-dev-rules-parity",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/7a25fb75fd9ace540f6616fd5d270b0e5a6ccb0b/datasets/wh40k-11e.json",
-      "sha256": "dc26503002ed78a9e7da7cda596b67efe3673fafe5800ea64003c37b75178064",
-      "bytes": 4979005
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/4f05b149fd193b36fe45fe3c8702db03f28d95d4/datasets/wh40k-11e.json",
+      "sha256": "a51be3ba67f46b2c0332ebcd693c684cd0ea160483cb3d4f5521f92256edfb43",
+      "bytes": 4978783
     },
     {
       "id": "wh40k-11e-legends",
