@@ -74,3 +74,11 @@ Anonymous community request: align existing AoS builder data with the official O
 ## 2026-11-30 - Ciaphas Cain Leader attachments (Dev only)
 
 Anonymous community report: the Leader badge did not expose attachment options. Added the five 11e bodyguards documented by [Wahapedia Legends](https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Ciaphas-Cain) and corroborated by New Recruit 11e. The official v1.3 card lists Leader without targets. Rules and points elsewhere are unchanged. [Data correction](https://github.com/IRONBUILT-LLC/ironbuilt-data/commit/894ae96152809b37b2e9921131da5ac91a3b7c2b).
+
+## 2026-12-12 — reviewed 11e Codex roster corrections (Dev only)
+
+- Community reports: restore Damned Legionnaires' Aid Unlooked For (the submitted official-app datasheet shows the restriction; [Games Workshop describes Upgrades as Enhancements](https://www.warhammer-community.com/en-gb/articles/3igubyxf/warhammer-tv-goes-to-armageddon-with-three-new-episodes/)). The app enforces this separately.
+- Decimus Kill Team: restore the model-specific Tacticus/Gravis assignments documented in the [Deathwatch faction pack, pp. 26–27](https://assets.warhammer-community.com/eng_08-06_warhammer40000_faction_pack_deathwatch-z0ebavrfze-muhcibnets.pdf#page=26). The submitted app screenshot corroborates current Immovable Conquerors eligibility. A Gravis Veteran is mandatory in both legal sizes; expose both aggregate unit keywords without copying one model's tags to another. Sergeant stats unchanged pending current official confirmation.
+- Iron Priest: widen only the Gift of the Iron Wolf target to Adeptus Astartes Vehicle. [Games Workshop's December preview](https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium/) describes the general Chapter-target widening; the [current 11e reference](https://www.wahapedia.ru/wh40k11ed/factions/space-wolves/Iron-Priest) corroborates the specific Gift change. Timing/effects and unrelated abilities unchanged.
+
+[Data correction](https://github.com/IRONBUILT-LLC/ironbuilt-data/commit/7f60935dfc7c49ae3db218fa9cf06e0f3c11dcc7). No change to points, Legends, historical/legacy sheets, or other manifest entries. No production release from this Dev correction.
