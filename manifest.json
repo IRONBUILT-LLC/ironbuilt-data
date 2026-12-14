@@ -30,11 +30,11 @@
       "name": "Warhammer 40,000 - 11th Edition - Deployment Maps",
       "game": "wh40k",
       "edition": "11e",
-      "version": "2026.12.09-event-companion-v1.4",
+      "version": "2026.12.14-event-companion-v1.4-w3",
       "provenance": "Community-derived dataset. Deployment layouts per the Warhammer 40,000 Event Companion. All map layouts and imagery are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation for personal use - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@b01da11184672ec2894e0b28a88b2ba55628c95b/datasets/wh40k-11e-maps.json",
-      "sha256": "f3d14987cf2043f90ccc56607e774ea1112d095609789dae9f2f7f881bda4041",
-      "bytes": 18196
+      "url": "https://cdn.jsdelivr.net/gh/IRONBUILT-LLC/ironbuilt-data@0459f974cabc8bfea5c7c9d99c7e93948e6c5441/datasets/wh40k-11e-maps.json",
+      "sha256": "1287bc7045d3f000ed877998e4e8936f7ec589e29724426104e6729b78aff652",
+      "bytes": 18264
     },
     {
       "id": "wh40k-11e-mfm15",
