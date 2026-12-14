@@ -1,0 +1,81 @@
+name: Verify scoped Vanguard Dev data
+on:
+  push:
+    branches: [qa/dec14-vanguard-data]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 9043a6a583269156380da11e6a391b8de7821f86
+      - name: Build isolated candidate
+        run: |
+          set -euo pipefail
+          base=9043a6a583269156380da11e6a391b8de7821f86
+          target=fix/dec14-vanguard-dev-data
+          test "$(git rev-parse HEAD)" = "$base"
+          test "$(git ls-remote origin "refs/heads/$target" | cut -f1)" = "$base"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json,copy
+          p=Path('datasets/wh40k-11e.json')
+          raw=p.read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='733455069ebf1fc974788b26072e6433df201af8b89287d5a94be33ccb7be280'
+          d=json.loads(raw)
+          def enc(d):
+           return json.dumps(d,ensure_ascii=False,separators=(',',':')).encode()
+          assert enc(d)==raw
+          u,=[u for u in d['factions']['Adeptus Astartes (Codex)']['data']['units'] if u['id']=='9e9c-bf4d-2d40-be82']
+          assert u['name'].lower()=='vanguard veteran squad with jump packs'
+          def objects(x):
+           if isinstance(x,dict):
+            yield x
+            for v in x.values(): yield from objects(v)
+           elif isinstance(x,list):
+            for v in x: yield from objects(v)
+          ids={'c8c9-0783-d9be-6582','c751-5391-7fbe-2ec1'}
+          rows=[m for m in objects(u) if m.get('id') in ids and 'groups' in m]
+          assert sorted(m['id'] for m in rows)==sorted(ids)
+          n=0
+          for m in rows:
+           g,=[g for g in m['groups'] if g.get('name')=='Pistol']
+           assert g.pop('perUnit')=='pistol'
+           n+=1
+          assert n==2
+          d['version']='2026.12.14-dev-vanguard-armament'
+          out=enc(d)
+          assert len(out)<len(raw) and len(raw)-len(out)<80
+          p.write_bytes(out)
+          print(n,'independent model selectors; output',len(out),hashlib.sha256(out).hexdigest())
+          PY
+          git add -- datasets/wh40k-11e.json
+          git commit -m 'Keep Vanguard jump-pack model pistol choices independent'
+          export PAYLOAD="$(git rev-parse HEAD)"
+          python3 - <<'PY'
+          import json,pathlib,os,hashlib
+          p=pathlib.Path('manifest.json'); a=p.read_text(); d=json.loads(a)
+          e,=[x for x in d['datasets'] if x['id']=='wh40k-11e']
+          old=e.copy(); raw=pathlib.Path('datasets/wh40k-11e.json').read_bytes()
+          e.update(version=json.loads(raw)['version'],url='https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/'+os.environ['PAYLOAD']+'/datasets/wh40k-11e.json',sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw))
+          for k in ('version','url','sha256','bytes'):
+           x=json.dumps(k)+': '+json.dumps(old[k]); y=json.dumps(k)+': '+json.dumps(e[k])
+           assert a.count(x)==1,k
+           a=a.replace(x,y)
+          assert json.loads(a)==d
+          p.write_text(a)
+          PY
+          cat >> contributions/CONTRIBUTIONS.md <<'EOF'
+          
+          - 2026-12-14 — Vanguard Veteran Squad with Jump Packs (Codex, Dev only): individual pistol and Combat Shield selection no longer changes the whole squad. Specialist plasma caps and the separate Legends entry are unchanged. [Current 11e reference](https://wahapedia.ru/wh40k11ed/factions/space-marines/Vanguard-Veteran-Squad-with-Jump-Packs).
+          EOF
+          git add -- manifest.json contributions/CONTRIBUTIONS.md
+          git commit -m 'Pin Vanguard armament correction on Dev candidate'
+          test "$(git diff --name-only "$base" | paste -sd, -)" = 'contributions/CONTRIBUTIONS.md,datasets/wh40k-11e.json,manifest.json'
+          git push origin "HEAD:refs/heads/$target"
+          git log -2 --oneline
