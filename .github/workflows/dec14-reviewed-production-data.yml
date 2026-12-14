@@ -1,0 +1,160 @@
+name: Verify scoped December 14 production data candidate
+on:
+  push:
+    branches: [qa/dec14-reviewed-production]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ab8477d87165180d2d3d70db9c50660118d476bd
+      - name: Compare pinned datasets and build isolated candidate
+        run: |
+          set -euo pipefail
+          base=ab8477d87165180d2d3d70db9c50660118d476bd
+          target=fix/dec14-reviewed-production-data
+          test "$(git rev-parse HEAD)" = "$base"
+          test "$(git ls-remote origin "refs/heads/$target" | cut -f1)" = "$base"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          curl -fsSL --retry 3 --max-time 40 'https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/368e31bd6f696e37c0f813946533fdea127b0ea2/datasets/wh40k-11e.json' -o /tmp/ib-0-wh40k-11e.json
+          curl -fsSL --retry 3 --max-time 40 'https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/368e31bd6f696e37c0f813946533fdea127b0ea2/datasets/wh40k-11e-legends.json' -o /tmp/ib-0-wh40k-11e-legends.json
+          curl -fsSL --retry 3 --max-time 40 'https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/7f60935dfc7c49ae3db218fa9cf06e0f3c11dcc7/datasets/wh40k-11e.json' -o /tmp/ib-1-wh40k-11e.json
+          curl -fsSL --retry 3 --max-time 40 'https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/3e36aa5812c46554217071b6a184abb7e1282a86/datasets/wh40k-11e-legends.json' -o /tmp/ib-1-wh40k-11e-legends.json
+          curl -fsSL --retry 3 --max-time 40 'https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/e5659b26857076a311161107643ee864e989dd18/datasets/wh40k-11e.json' -o /tmp/ib-2-wh40k-11e.json
+          curl -fsSL --retry 3 --max-time 40 'https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/6771a7b19416d480c01776f705e988df55b39b01/datasets/wh40k-11e-legends.json' -o /tmp/ib-2-wh40k-11e-legends.json
+          python3 - datasets <<'PY'
+          from pathlib import Path
+          from copy import deepcopy
+          import hashlib,json,sys
+          
+          versions=['2026.12.11-stable-reviewed-fixes','2026.12.12-dev-roster-rules-fixes','2026.12.14-dev-decimus-sergeant']
+          hashes={
+          'wh40k-11e': ['ce00ed8a0010b52d9bda54bbd7488d448611eb072742b401132b8f65e646913a','8f9acb4d75ed6d1efb49eb2457c1dc592e38c1812f4c0c5bf3a8d81f893dddd5','020945d21859178122295b2f5303e119e3546697dbc2c060a66f858ff0d267cb'],
+          'wh40k-11e-legends':['822677b80a12f42079b2b3953d72e1412d78ef4693329aacb0a6dd32d8403559','1908174f7b552b462b72b8124771053d285f28d29d3b14c17c0ebf662e5333e2','05bfc4e33dcca8dd41c773dadc788bceda95b23392ce709ed0334cd8870160ab']}
+          legacy='Adeptus Astartes'; codex=legacy+' (Codex)'
+          chap='ib-ba-chaplain-jump-pack-11e'
+          def encode(d):return json.dumps(d,ensure_ascii=False,separators=(',',':')).encode()
+          def squad(d,f,leg):return d['factions'][f]['units'] if leg else d['factions'][f]['data']['units']
+          def by_id(s):
+           d={u['id']:u for u in s}
+           assert len(d)==len(s)
+           return d
+          for ds,check in hashes.items():
+           rows=[]
+           for i,h in enumerate(check):
+            raw=Path(f'/tmp/ib-{i}-{ds}.json').read_bytes()
+            assert hashlib.sha256(raw).hexdigest()==h
+            rows.append(json.loads(raw))
+           a,b,c=rows
+           original=deepcopy(a)
+           leg=ds.endswith('-legends')
+           changed=set()
+           if not leg:
+            chosen={(legacy,'f151-e676-d3b8-200c'),(codex,'f151-e676-d3b8-200c'),(legacy,chap),(codex,chap),(codex,'9e9c-bf4d-2d40-be82'),('Adeptus Mechanicus','52e7-9347-3f16-9eec'),('Orks','c1a6-b46c-d1cc-acf7'),('Orks','c86e-1fcc-2249-5c11'),('Orks','cfb0-9c90-3ea7-e217'),('Leagues of Votann','c7ea-1b76-c8c1-4786')}
+            for f,k in sorted(chosen):
+             aa,bb,cc=[squad(d,f,False) for d in rows]; x,y,z=[by_id(s).get(k) for s in (aa,bb,cc)]
+             assert x==y and z!=y,(f,k)
+             if x is not None:aa[aa.index(x)]=deepcopy(z)
+             else:
+              assert k==chap
+              idx=next(i for i,u in enumerate(cc) if u['id']==k)
+              predecessor=cc[idx-1]['id']
+              aa.insert(next(i for i,u in enumerate(aa) if u['id']==predecessor)+1,deepcopy(z))
+             changed.add((f,k))
+            k='b169-ff89-b05e-3884'
+            x,y,z=[by_id(squad(d,codex,False))[k] for d in rows]
+            assert x['keywords']+['Tacticus','Gravis']==y['keywords']==z['keywords']
+            x['keywords']=deepcopy(z['keywords'])
+            for key,m in by_id(x['models'][0]['models']).items():
+             before=by_id(y['models'][0]['models'])[key]
+             after=by_id(z['models'][0]['models'])[key]
+             extra='Gravis' if key=='738d-ec99-12e9-5c38' else 'Tacticus'
+             assert m['keywords']+[extra]==before['keywords']==after['keywords']
+             m['keywords']=deepcopy(after['keywords'])
+             if key=='4d2d-a64b-71d4-c791':
+              assert [m['stats'][q] for q in ('M','T','W')]==['5"','6','3']
+              assert [after['stats'][q] for q in ('M','T','W')]==['6"','5','2']
+              m['stats'].update({q:after['stats'][q] for q in ('M','T','W')})
+             assert m==after
+            assert x==z
+            changed.add((codex,k))
+            k='8d5a-d832-8ad2-552a'
+            x,y,z=[by_id(squad(d,codex,False))[k] for d in rows]
+            extra,=[q for q in y['abilities'] if q not in x['abilities']]
+            assert extra['name']=='Aid Unlooked For' and x['enhancements'] is False
+            x['abilities'].append(deepcopy(extra)); assert x==z
+            changed.add((codex,k))
+            k='3212-bec7-a50e-3363'
+            x,y,z=[by_id(squad(d,codex,False))[k] for d in rows]
+            assert x['name']=='Iron Priest'
+            ab,=[q for q in x['abilities'] if q['name']=='Gift of the Iron Wolf']
+            assert ab['desc'].count('SPACE WOLVES VEHICLE')==1
+            ab['desc']=ab['desc'].replace('SPACE WOLVES VEHICLE','ADEPTUS ASTARTES VEHICLE')
+            assert x==z
+            changed.add((codex,k))
+           else:
+            for f in [legacy,codex]:
+             us=[by_id(squad(d,f,True)) for d in rows]
+             k,=[u['id'] for u in us[0].values() if u['name']=='Centurion Devastator Squad']
+             x,y,z=[u[k] for u in us]
+             assert x==y
+             q=x['models'][0]['models']
+             assert len(q)==2
+             for m in q:
+              opt,=[opt for g in m['groups'] for opt in g['options'] if opt['name'].casefold()=='twin lascannon']
+              assert opt.pop('unavailable') is True
+             assert x==z
+             changed.add((f,k))
+           actual=set()
+           for f in a['factions']:
+            o=by_id(squad(original,f,leg)); n=by_id(squad(a,f,leg))
+            actual.update((f,k) for k in o.keys()|n.keys() if o.get(k)!=n.get(k))
+           assert actual==changed,(actual-changed,changed-actual)
+           a['version']='2026.12.14-reviewed-bug-fixes'
+           out=encode(a)
+           print(ds,len(actual),len(out),hashlib.sha256(out).hexdigest(),sorted(actual))
+           if len(sys.argv)>1: Path(sys.argv[1],ds+'.json').write_bytes(out)
+          PY
+          test "$(sha256sum datasets/wh40k-11e.json | cut -d ' ' -f1)" = 'fad11403b7fda5e52f4728c6566815e282aa1842bc638d535c03537e6bae35ac'
+          test "$(sha256sum datasets/wh40k-11e-legends.json | cut -d ' ' -f1)" = 'e550303d83afed499aa254a854d9bba34df811d1f01abb53be320b7e10a1bb3b'
+          git add -- datasets/wh40k-11e.json datasets/wh40k-11e-legends.json
+          git commit -m 'Prepare scoped December 14 rules and wargear corrections'
+          export PAYLOAD="$(git rev-parse HEAD)"
+          python3 - <<'PY'
+          from pathlib import Path
+          from copy import deepcopy
+          import hashlib,json,os
+          p=Path('manifest.json'); raw=p.read_text()
+          m=json.loads(raw); before=deepcopy(m)
+          ids={'wh40k-11e','wh40k-11e-legends'}
+          for e in m['datasets']:
+           ds=e.get('id')
+           if ds not in ids:continue
+           old=deepcopy(e); f=Path('datasets',ds+'.json').read_bytes()
+           e.update(version=json.loads(f)['version'],url='https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/'+os.environ['PAYLOAD']+'/datasets/'+ds+'.json',bytes=len(f),sha256=hashlib.sha256(f).hexdigest())
+           for k in ('version','url','bytes','sha256'):
+            token=json.dumps(k)+': '+json.dumps(old[k])
+            if k=='version':
+             continue
+            assert raw.count(token)==1,(ds,k)
+            raw=raw.replace(token,json.dumps(k)+': '+json.dumps(e[k]))
+           # Replace only this dataset's version, not versions for other manifest records.
+           index=raw.index('"id": "'+ds+'"')
+           version='"version": '+json.dumps(old['version'])
+           pos=raw.index(version,index)
+           assert pos<raw.index('"url":',index),ds
+           raw=raw[:pos]+raw[pos:].replace(version,'"version": '+json.dumps(e['version']),1)
+          assert json.loads(raw)==m
+          assert [x for x in m['datasets'] if x['id'] not in ids]==[x for x in before['datasets'] if x['id'] not in ids]
+          p.write_text(raw)
+          PY
+          git add -- manifest.json
+          git commit -m 'Pin only reviewed production core and Legends updates'
+          test "$(git diff --name-only "$base" | paste -sd, -)" = 'datasets/wh40k-11e-legends.json,datasets/wh40k-11e.json,manifest.json'
+          git push origin "HEAD:refs/heads/$target"
+          git rev-parse HEAD
