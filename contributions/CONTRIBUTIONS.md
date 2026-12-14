@@ -90,3 +90,5 @@ Community report: the hunter-killer missile option did not show the full set of 
 ## 2026-12-14 — Reviewed 11e datasheets and Centurion Legends (Dev only)
 
 Scoped to Castellan chainsword Strength, Blood Angels Chaplain with Jump Pack as a separate supplement entry, Berehk's revised Heroic Intervention exception, Sydonian Skatros' Achillan Eye and the Centurion Devastator Squad's already-priced Twin Lascannon choice. Verified against the December official update or matching current 11e references; no other profiles, archived editions, or production data changed.
+
+- 2026-12-14 — Vanguard Veteran Squad with Jump Packs (Codex, Dev only): individual pistol and Combat Shield selection no longer changes the whole squad. Specialist plasma caps and the separate Legends entry are unchanged. [Current 11e reference](https://wahapedia.ru/wh40k11ed/factions/space-marines/Vanguard-Veteran-Squad-with-Jump-Packs).
