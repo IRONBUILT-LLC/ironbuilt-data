@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.14-dev-lootas-attachments",
+      "version": "2026.12.14-dev-decimus-sergeant",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/e6f893419cb58d06c42bfb5ab1ef7ad3f83c1c74/datasets/wh40k-11e.json",
-      "sha256": "2250ee0bf971fcd8128887f5c3ea3dfd90b43d7eb8f52cccc463e2392119b499",
-      "bytes": 4982698
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/e5659b26857076a311161107643ee864e989dd18/datasets/wh40k-11e.json",
+      "sha256": "020945d21859178122295b2f5303e119e3546697dbc2c060a66f858ff0d267cb",
+      "bytes": 4982696
     },
     {
       "id": "wh40k-11e-legends",
