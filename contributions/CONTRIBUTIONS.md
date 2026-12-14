@@ -82,3 +82,7 @@ Anonymous community report: the Leader badge did not expose attachment options. 
 - Iron Priest: widen only the Gift of the Iron Wolf target to Adeptus Astartes Vehicle. [Games Workshop's December preview](https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium/) describes the general Chapter-target widening; the [current 11e reference](https://www.wahapedia.ru/wh40k11ed/factions/space-wolves/Iron-Priest) corroborates the specific Gift change. Timing/effects and unrelated abilities unchanged.
 
 [Data correction](https://github.com/IRONBUILT-LLC/ironbuilt-data/commit/7f60935dfc7c49ae3db218fa9cf06e0f3c11dcc7). No change to points, Legends, historical/legacy sheets, or other manifest entries. No production release from this Dev correction.
+
+## 2026-12-14 — Legends Leviathan Dreadnought (Dev only)
+
+Community report: the hunter-killer missile option did not show the full set of three. The [Games Workshop Legends datasheet](https://assets.warhammer-community.com/eng_08-06_warhammer40000_faction_pack_space-marines-nd2ezs5yzn-wxe2nf2ckk.pdf#page=165) confirms three missiles. The existing toggle and stored selection are unchanged; the selected bundle now yields three One Shot profiles in the roster readout. No points or other datasheets changed.

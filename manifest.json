@@ -158,12 +158,12 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.11-dev-gameplay-reports",
+      "version": "2026.12.14-dev-leviathan-hunter-killers",
       "provenance": "Reviewed Warhammer Legends datasheets for 11th edition and the Crucible of Champions builder graph. Add-on to the 11th Edition dataset.",
       "extends": "wh40k-11e",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/7a25fb75fd9ace540f6616fd5d270b0e5a6ccb0b/datasets/wh40k-11e-legends.json",
-      "sha256": "1a3fbc759798e1743cddb749418ef70422167fa0bfc248df0a4b518dc464b7ee",
-      "bytes": 11887495,
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/3e36aa5812c46554217071b6a184abb7e1282a86/datasets/wh40k-11e-legends.json",
+      "sha256": "1908174f7b552b462b72b8124771053d285f28d29d3b14c17c0ebf662e5333e2",
+      "bytes": 11887575,
       "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/5be786a317b13e0cb03eb49624dc93d7b9d23a76/datasets/wh40k-11e-legends-audit.json"
     },
     {
