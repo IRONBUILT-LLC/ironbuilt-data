@@ -1,0 +1,112 @@
+name: Check scoped Sporocyst datasheet reference
+on:
+  push:
+    branches: [qa/dec14-sporocyst-reference]
+permissions:
+  contents: write
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 05bac76fae40a1db24f1108bc87a2b43710118bc
+      - name: Verify exact one-word change and actual app reader
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 05bac76fae40a1db24f1108bc87a2b43710118bc
+          test "$(git ls-remote origin refs/heads/fix/dec14-sporocyst-reference-dev | cut -f1)" = 05bac76fae40a1db24f1108bc87a2b43710118bc
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          cp datasets/wh40k-11e.json /tmp/wh40k-sporocyst-before.json
+          python3 - <<'IB_PY'
+          from pathlib import Path
+          from copy import deepcopy
+          import hashlib,json
+          p=Path('datasets/wh40k-11e.json')
+          raw=p.read_bytes();assert hashlib.sha256(raw).hexdigest()=='020945d21859178122295b2f5303e119e3546697dbc2c060a66f858ff0d267cb'
+          d=json.loads(raw); enc=lambda x: json.dumps(x,ensure_ascii=False,separators=(',',':')).encode()
+          assert enc(d)==raw
+          assert d['version']=='2026.12.14-dev-decimus-sergeant'
+          unit,=[u for u in d['factions']['Tyranids']['data']['units'] if u['id']=='2cdd-3bf1-55e0-7641']
+          assert unit['name']=='Sporocyst'
+          ability,=[a for a in unit['abilities'] if a['name']=='Seed Mucolids']
+          before=ability['desc']; assert before.count('MUCOLID SPORES containing 1 model')==1
+          after=before.replace('MUCOLID SPORES containing 1 model','MUCOLID SPORES unit containing 1 model')
+          ability['desc']=after; d['version']='2026.12.14-dev-sporocyst-reference'
+          out=enc(d)
+          ability['desc']=before; d['version']='2026.12.14-dev-decimus-sergeant'
+          assert enc(d)==raw
+          p.write_bytes(out)
+          print('Only Seed Mucolids label and dataset version changed',len(out),hashlib.sha256(out).hexdigest())
+          IB_PY
+          node - <<'IB_JS'
+          const assert=require('node:assert/strict'),fs=require('node:fs');
+          let UNITS=[],_spawnCache={};
+          const currentFactionName='Tyranids';
+          function _spawnedUnitFor(u){
+            if(!u) return null;
+            var key = (u.id||u.name||'') + '@' + (typeof currentFactionName!=='undefined' ? currentFactionName : '');
+            if(_spawnCache[key] !== undefined) return _spawnCache[key];
+            var found = null;
+            try{
+              var abs = (u.abilities||[]).concat(u.subAbilities||[]);
+              // GW writes this two ways: "add one new SPORE MINES unit to your army" (Biovores)
+              // and "Add a new SPORE MINES unit containing D3 models to your army" (Harpy).
+              var rx = /add (?:one|1|an?) new ([A-Za-z][A-Za-z'\u2019\- ]+?) unit\b[^.]{0,70}?to your army/i;
+              for(var i=0;i<abs.length && !found;i++){
+                var a = abs[i]; var d = (a && (a.desc||a.text)) || '';
+                // Keyword markup off first: the Parasite of Mortrex prints "add one new **^^Ripper Swarms^^** unit",
+                // and the asterisks stopped the name at nothing, so it had no Reference (2026-10-05).
+                var m = rx.exec(String(d).replace(/[\u00a0\u202f]/g,' ').replace(/[\*\^]/g,''));
+                if(!m) continue;
+                var want = m[1].trim().toLowerCase();
+                var pool = ((typeof FACTIONS!=='undefined' && FACTIONS[currentFactionName]||{}).units) ||
+                           (typeof UNITS!=='undefined' ? UNITS : []) || [];
+                // The rules name the unit in capitals and sometimes singular ("one new SPORE MINE unit"), so try
+                // the name as written, then with and without a trailing s.
+                var forms = [want, want + 's', want.replace(/s$/,'')];
+                for(var j=0;j<pool.length && !found;j++){
+                  var n = String(pool[j] && pool[j].name || '').toLowerCase();
+                  if(n && forms.indexOf(n) >= 0 && pool[j] !== u) found = { unit: pool[j], ability: (a && a.name) || '' };
+                }
+              }
+            }catch(e){ found = null; }
+            _spawnCache[key] = found;
+            return found;
+          }
+          const before=JSON.parse(fs.readFileSync('/tmp/wh40k-sporocyst-before.json')).factions.Tyranids.data.units;
+          const after=JSON.parse(fs.readFileSync('datasets/wh40k-11e.json')).factions.Tyranids.data.units;
+          const read=(ds)=>{UNITS=ds;_spawnCache={};return ['Biovores','Harpy','Parasite of Mortrex','Sporocyst'].map(n=>_spawnedUnitFor(ds.find(x=>x.name===n))?.unit?.name??null);};
+          assert.deepEqual(read(before),['Spore Mines','Spore Mines','Ripper Swarms',null]);
+          assert.deepEqual(read(after),['Spore Mines','Spore Mines','Ripper Swarms','Mucolid Spores']);
+          for(const name of ['Spore Mines','Ripper Swarms','Mucolid Spores']) {
+           const old=before.find(x=>x.name===name), current=after.find(x=>x.name===name);
+           assert.deepEqual(current,old); assert.ok(current.ptsTable[0].pts>0);
+          }
+          console.log('Existing read-only reference renderer: Mucolid Spores appears; three other links unchanged; all three paid datasheets unchanged.');
+          IB_JS
+          git add -- datasets/wh40k-11e.json
+          git commit -m 'Restore the Sporocyst’s Mucolid Spores reference link'
+          export PAYLOAD="$(git rev-parse HEAD)"
+          python3 - <<'IB_PY'
+          import json,pathlib,os,hashlib
+          p=pathlib.Path('manifest.json'); a=p.read_text(); d=json.loads(a)
+          e,=[x for x in d['datasets'] if x['id']=='wh40k-11e']
+          old=e.copy(); raw=pathlib.Path('datasets/wh40k-11e.json').read_bytes()
+          assert old['sha256']=='020945d21859178122295b2f5303e119e3546697dbc2c060a66f858ff0d267cb'
+          e.update(version=json.loads(raw)['version'],url='https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/'+os.environ['PAYLOAD']+'/datasets/wh40k-11e.json',sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw))
+          for k in ('version','url','sha256','bytes'):
+           x=json.dumps(k)+': '+json.dumps(old[k]); y=json.dumps(k)+': '+json.dumps(e[k])
+           assert a.count(x)==1,k
+           a=a.replace(x,y)
+          assert json.loads(a)==d
+          p.write_text(a)
+          IB_PY
+          git add -- manifest.json
+          git commit -m 'Pin the scoped Sporocyst reference correction candidate'
+          git diff --check 05bac76fae40a1db24f1108bc87a2b43710118bc
+          test "$(git diff --name-only 05bac76fae40a1db24f1108bc87a2b43710118bc | paste -sd, -)" = 'datasets/wh40k-11e.json,manifest.json'
+          git push origin HEAD:refs/heads/fix/dec14-sporocyst-reference-dev
+          git rev-parse HEAD
