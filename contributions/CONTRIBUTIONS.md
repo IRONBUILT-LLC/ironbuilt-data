@@ -86,3 +86,7 @@ Anonymous community report: the Leader badge did not expose attachment options. 
 ## 2026-12-14 — Legends Leviathan Dreadnought (Dev only)
 
 Community report: the hunter-killer missile option did not show the full set of three. The [Games Workshop Legends datasheet](https://assets.warhammer-community.com/eng_08-06_warhammer40000_faction_pack_space-marines-nd2ezs5yzn-wxe2nf2ckk.pdf#page=165) confirms three missiles. The existing toggle and stored selection are unchanged; the selected bundle now yields three One Shot profiles in the roster readout. No points or other datasheets changed.
+
+## 2026-12-14 — Reviewed 11e datasheets and Centurion Legends (Dev only)
+
+Scoped to Castellan chainsword Strength, Blood Angels Chaplain with Jump Pack as a separate supplement entry, Berehk's revised Heroic Intervention exception, Sydonian Skatros' Achillan Eye and the Centurion Devastator Squad's already-priced Twin Lascannon choice. Verified against the December official update or matching current 11e references; no other profiles, archived editions, or production data changed.

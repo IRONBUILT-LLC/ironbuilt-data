@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.12-dev-roster-rules-fixes",
+      "version": "2026.12.14-dev-reviewed-rules-reports",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/7f60935dfc7c49ae3db218fa9cf06e0f3c11dcc7/datasets/wh40k-11e.json",
-      "sha256": "8f9acb4d75ed6d1efb49eb2457c1dc592e38c1812f4c0c5bf3a8d81f893dddd5",
-      "bytes": 4978981
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/6771a7b19416d480c01776f705e988df55b39b01/datasets/wh40k-11e.json",
+      "sha256": "733455069ebf1fc974788b26072e6433df201af8b89287d5a94be33ccb7be280",
+      "bytes": 4982710
     },
     {
       "id": "wh40k-11e-legends",
@@ -158,12 +158,12 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.14-dev-leviathan-hunter-killers",
+      "version": "2026.12.14-dev-centurion-lascannons",
       "provenance": "Reviewed Warhammer Legends datasheets for 11th edition and the Crucible of Champions builder graph. Add-on to the 11th Edition dataset.",
       "extends": "wh40k-11e",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/3e36aa5812c46554217071b6a184abb7e1282a86/datasets/wh40k-11e-legends.json",
-      "sha256": "1908174f7b552b462b72b8124771053d285f28d29d3b14c17c0ebf662e5333e2",
-      "bytes": 11887575,
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/6771a7b19416d480c01776f705e988df55b39b01/datasets/wh40k-11e-legends.json",
+      "sha256": "05bfc4e33dcca8dd41c773dadc788bceda95b23392ce709ed0334cd8870160ab",
+      "bytes": 11887495,
       "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/5be786a317b13e0cb03eb49624dc93d7b9d23a76/datasets/wh40k-11e-legends-audit.json"
     },
     {
