@@ -1,0 +1,79 @@
+name: Verify scoped Decimus Dev data
+on:
+  push:
+    branches: [qa/dec14-decimus-data]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 22ce621abf301b87330991b66ce62c835e06aeca
+      - name: Build isolated candidate
+        run: |
+          set -euo pipefail
+          base=22ce621abf301b87330991b66ce62c835e06aeca
+          target=fix/dec14-decimus-dev-data
+          test "$(git rev-parse HEAD)" = "$base"
+          test "$(git ls-remote origin "refs/heads/$target" | cut -f1)" = "$base"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          from pathlib import Path
+          from copy import deepcopy
+          import hashlib,json
+          p=Path('datasets/wh40k-11e.json')
+          raw=p.read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='2250ee0bf971fcd8128887f5c3ea3dfd90b43d7eb8f52cccc463e2392119b499'
+          d=json.loads(raw)
+          def enc(x): return json.dumps(x,ensure_ascii=False,separators=(',',':')).encode()
+          assert enc(d)==raw
+          old_version=d['version']
+          u,=[u for u in d['factions']['Adeptus Astartes (Codex)']['data']['units'] if u['id']=='b169-ff89-b05e-3884']
+          assert u['name']=='Decimus Kill Team'
+          group,=u['models']
+          m,=[m for m in group['models'] if m['id']=='4d2d-a64b-71d4-c791']
+          g,=[m for m in group['models'] if m['id']=='738d-ec99-12e9-5c38']
+          assert m['name']=='Kill Team Sergeant' and 'Tacticus' in m['keywords'] and 'Gravis' in g['keywords']
+          prior=deepcopy(m['stats'])
+          assert prior==g['stats']==dict(M='5"',T='6',W='3',SV='3+',LD='6+',OC='2')
+          m['stats'].update(M='6"',T='5',W='2')
+          new=deepcopy(m['stats'])
+          assert new==u['stats'] and prior==g['stats']
+          m['stats'].update(prior)
+          assert enc(d)==raw
+          m['stats'].update(new)
+          d['version']='2026.12.14-dev-decimus-sergeant'
+          assert old_version=='2026.12.14-dev-lootas-attachments'
+          out=enc(d);p.write_bytes(out)
+          print('Sergeant only:',prior,'->',new)
+          print('Payload:',len(out),hashlib.sha256(out).hexdigest())
+          PY
+          git add -- datasets/wh40k-11e.json
+          git commit -m 'Correct the Codex Decimus Kill Team Sergeant statline'
+          export PAYLOAD="$(git rev-parse HEAD)"
+          python3 - <<'PY'
+          import json,pathlib,os,hashlib
+          p=pathlib.Path('manifest.json'); a=p.read_text(); d=json.loads(a)
+          e,=[x for x in d['datasets'] if x['id']=='wh40k-11e']
+          old=e.copy(); raw=pathlib.Path('datasets/wh40k-11e.json').read_bytes()
+          e.update(version=json.loads(raw)['version'],url='https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/'+os.environ['PAYLOAD']+'/datasets/wh40k-11e.json',sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw))
+          for k in ('version','url','sha256','bytes'):
+           x=json.dumps(k)+': '+json.dumps(old[k]); y=json.dumps(k)+': '+json.dumps(e[k])
+           assert a.count(x)==1,k
+           a=a.replace(x,y)
+          assert json.loads(a)==d
+          p.write_text(a)
+          PY
+          cat >> contributions/CONTRIBUTIONS.md <<'EOF'
+          
+          - 2026-12-14 — Deathwatch: [current 11e Wahapedia Decimus card](https://wahapedia.ru/wh40k11ed/factions/space-marines/Decimus-Kill-Team). Match the Codex Kill Team Sergeant's M 6″, T 5, W 2. Gravis Veteran, equipment, keywords, and older rules variants are unchanged.
+          EOF
+          git add -- manifest.json contributions/CONTRIBUTIONS.md
+          git commit -m 'Pin scoped Decimus statline update on Dev candidate'
+          test "$(git diff --name-only "$base" | paste -sd, -)" = 'contributions/CONTRIBUTIONS.md,datasets/wh40k-11e.json,manifest.json'
+          git push origin "HEAD:refs/heads/$target"
+          git rev-parse HEAD
