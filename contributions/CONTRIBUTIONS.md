@@ -92,3 +92,5 @@ Community report: the hunter-killer missile option did not show the full set of 
 Scoped to Castellan chainsword Strength, Blood Angels Chaplain with Jump Pack as a separate supplement entry, Berehk's revised Heroic Intervention exception, Sydonian Skatros' Achillan Eye and the Centurion Devastator Squad's already-priced Twin Lascannon choice. Verified against the December official update or matching current 11e references; no other profiles, archived editions, or production data changed.
 
 - 2026-12-14 — Vanguard Veteran Squad with Jump Packs (Codex, Dev only): individual pistol and Combat Shield selection no longer changes the whole squad. Specialist plasma caps and the separate Legends entry are unchanged. [Current 11e reference](https://wahapedia.ru/wh40k11ed/factions/space-marines/Vanguard-Veteran-Squad-with-Jump-Packs).
+
+- 2026-12-14 — Orks (Dev only): [Games Workshop's current Orks rules table](https://40k-rules.warhammer-community.com/en/orks) lists Lootas for Mek as Support and both Big Mek profiles as Leaders. Added only those three missing attachment targets; Lootas' existing Legends status and Wreckas detachment rules were not changed.
