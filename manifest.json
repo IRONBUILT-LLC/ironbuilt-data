@@ -158,13 +158,13 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.14-dev-centurion-lascannons",
+      "version": "2026.12.14-dev-unaligned-casual-legends",
       "provenance": "Reviewed Warhammer Legends datasheets for 11th edition and the Crucible of Champions builder graph. Add-on to the 11th Edition dataset.",
       "extends": "wh40k-11e",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/6771a7b19416d480c01776f705e988df55b39b01/datasets/wh40k-11e-legends.json",
-      "sha256": "05bfc4e33dcca8dd41c773dadc788bceda95b23392ce709ed0334cd8870160ab",
-      "bytes": 11887495,
-      "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/5be786a317b13e0cb03eb49624dc93d7b9d23a76/datasets/wh40k-11e-legends-audit.json"
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/659d845c9ba280288255a1187712f997138f0c8b/datasets/wh40k-11e-legends.json",
+      "sha256": "e5541d4fccc29488254e7892256abc64ba772988738b9c1e1316434e1b8e4b02",
+      "bytes": 11947305,
+      "auditUrl": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/659d845c9ba280288255a1187712f997138f0c8b/datasets/wh40k-11e-legends-audit.json"
     },
     {
       "id": "wh40k-11e-titans",
