@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "IRONBUILT community datasets",
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "datasets": [
     {
       "id": "gdf-2025",
@@ -100,9 +100,9 @@
     },
     {
       "id": "aos-4",
-      "version": "2026.11.20-6909c140-nov18-audit1",
-      "bytes": 2425433,
-      "sha256": "97e653a64aaff474e36fb6e6f40352d977e0022dcf3cffdd43dbf33d50d1c230",
+      "version": "2026.12.16-selective-review3",
+      "bytes": 2487536,
+      "sha256": "270aba1b7e40f79fe84e7c2882ffa22f8fc501e88e4c0fe078f76927a41ddf36",
       "encoding": "gzip",
       "name": "Age of Sigmar",
       "game": "aos",
@@ -110,8 +110,8 @@
       "schema": 1,
       "kind": "catalogue-system",
       "devOnly": true,
-      "provenance": "Unofficial community-derived Age of Sigmar 4th edition. Uses the preserved 98-catalogue source with selected official November 18, 2026 general matched-play changes. Khazalite Holds profiles are available as a reference. Adds scoped White Dwarf and Path to Glory reference records. Native Khazalite roster building and campaign progression remain outside this catalogue.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/fa98a5bb05eb4776f3abd8d3d280574c1a49a321/datasets/aos-4.json.gz"
+      "provenance": "Unofficial community-derived Age of Sigmar 4th edition. Includes selected, source-verified December 2026 matched-play points, Scorched Earth, and Skryre regiment corrections. Not a full December rules refresh.",
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/91ffb403added6ae871a209d01a4fa64a37546fc/datasets/aos-4.json.gz"
     },
     {
       "id": "killteam-2024",
