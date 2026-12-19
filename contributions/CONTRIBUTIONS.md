@@ -96,3 +96,7 @@ Scoped to Castellan chainsword Strength, Blood Angels Chaplain with Jump Pack as
 - 2026-12-14 — Orks (Dev only): [Games Workshop's current Orks rules table](https://40k-rules.warhammer-community.com/en/orks) lists Lootas for Mek as Support and both Big Mek profiles as Leaders. Added only those three missing attachment targets; Lootas' existing Legends status and Wreckas detachment rules were not changed.
 
 - 2026-12-14 — Deathwatch: [current 11e Wahapedia Decimus card](https://wahapedia.ru/wh40k11ed/factions/space-marines/Decimus-Kill-Team). Match the Codex Kill Team Sergeant's M 6″, T 5, W 2. Gravis Veteran, equipment, keywords, and older rules variants are unchanged.
+
+## 2026-12-19
+
+Anonymous · T’au Empire · Tiger Shark and AX-1-0 Tiger Shark: **Applied on Dev.** Move and Objective Control now show dashes, matching the official T’au Empire faction pack (pp. 13 and 15). (`8c09451a`)

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "IRONBUILT community datasets",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "datasets": [
     {
       "id": "gdf-2025",
@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.18-dev-borthrod-gland",
+      "version": "2026.12.19-dev-tiger-shark-statlines",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/f5db97fb7092db88561aeb04e81df72cf7cd21c1/datasets/wh40k-11e.json",
-      "sha256": "d2c28dc137ca747d486c1390a8ffd2d7ab2b15c81bcd30e967aea6d427418e54",
-      "bytes": 4967163
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8c09451a0f0df635e6a18a25d16d5d1204986a52/datasets/wh40k-11e.json",
+      "sha256": "9825e974891fcb6c2e6159d65d58ac517546aab9ca64f91da103c5fbe2a1e0fd",
+      "bytes": 4967162
     },
     {
       "id": "wh40k-11e-legends",
