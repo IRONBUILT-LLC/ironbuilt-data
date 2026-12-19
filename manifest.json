@@ -90,11 +90,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.16-reviewed-sisters-rules",
+      "version": "2026.12.19-stable-reviewed-unit-fixes",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/965af22cc07ab5dc3eba774a716decd42933c653/datasets/wh40k-11e.json",
-      "sha256": "d2486cf72b3570ce5222417c8b67acde48608704741a46cffa9c5f57bff8b17b",
-      "bytes": 4982994
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/799a03ced317035fb26660567159f793c8fa5830/datasets/wh40k-11e.json",
+      "sha256": "40d60fb2baa497574f9f94917fd0f511fe122e7c93e320c0d37eac30820bf5e1",
+      "bytes": 4966455
     },
     {
       "id": "wh40k-11e-legends",
