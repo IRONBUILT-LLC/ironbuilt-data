@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.20-dev-talonstrike-keywords",
+      "version": "2026.12.20-dev-grimaldus-chaplain",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/8224354cbd88e8694ad2e141bbf52e13016c1088/datasets/wh40k-11e.json",
-      "sha256": "b615c22908aab3471fd6e3e14192a6477c1242e11e8c86dd537c79351840ac4b",
-      "bytes": 4967192
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/65f95e07867a010fa140c02a12a9a7c253e6cc53/datasets/wh40k-11e.json",
+      "sha256": "62c6c4ab1988f8dc0b28cd6814e3c36eee55963e2beae9324d545f49dfe55f53",
+      "bytes": 4967212
     },
     {
       "id": "wh40k-11e-legends",
