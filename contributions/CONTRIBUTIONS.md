@@ -100,3 +100,7 @@ Scoped to Castellan chainsword Strength, Blood Angels Chaplain with Jump Pack as
 ## 2026-12-19
 
 Anonymous · T’au Empire · Tiger Shark and AX-1-0 Tiger Shark: **Applied on Dev.** Move and Objective Control now show dashes, matching the official T’au Empire faction pack (pp. 13 and 15). (`8c09451a`)
+
+## 2026-12-20
+
+Anonymous · Deathwatch · Talonstrike Kill Team: **Applied on Dev.** Unit-targeted Gravis stratagems are shown because the squad contains Gravis models. The Sergeant and ordinary Intercessors remain Tacticus. See the [11e datasheet](https://wahapedia.ru/wh40k11ed/factions/space-marines/Talonstrike-Kill-Team) and [mixed keywords rule 02.05.01](https://wahapedia.ru/wh40k11ed/the-rules/rules-appendix/). (`8224354c`)
