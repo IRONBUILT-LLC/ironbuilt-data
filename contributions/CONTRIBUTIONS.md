@@ -104,3 +104,5 @@ Anonymous · T’au Empire · Tiger Shark and AX-1-0 Tiger Shark: **Applied on D
 ## 2026-12-20
 
 Anonymous · Deathwatch · Talonstrike Kill Team: **Applied on Dev.** Unit-targeted Gravis stratagems are shown because the squad contains Gravis models. The Sergeant and ordinary Intercessors remain Tacticus. See the [11e datasheet](https://wahapedia.ru/wh40k11ed/factions/space-marines/Talonstrike-Kill-Team) and [mixed keywords rule 02.05.01](https://wahapedia.ru/wh40k11ed/the-rules/rules-appendix/). (`8224354c`)
+
+Anonymous · Death Guard · Gellerpox Infected and Mutoid Vermin: **Applied on Dev as archived options.** The 11e profiles and points use the source Chaos Space Marines sheets; Death Guard use follows the older Legends conversion for agreed casual games, not current official eligibility. (`655f2f5c`)
