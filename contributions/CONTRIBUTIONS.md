@@ -106,3 +106,9 @@ Anonymous · T’au Empire · Tiger Shark and AX-1-0 Tiger Shark: **Applied on D
 Anonymous · Deathwatch · Talonstrike Kill Team: **Applied on Dev.** Unit-targeted Gravis stratagems are shown because the squad contains Gravis models. The Sergeant and ordinary Intercessors remain Tacticus. See the [11e datasheet](https://wahapedia.ru/wh40k11ed/factions/space-marines/Talonstrike-Kill-Team) and [mixed keywords rule 02.05.01](https://wahapedia.ru/wh40k11ed/the-rules/rules-appendix/). (`8224354c`)
 
 Anonymous · Death Guard · Gellerpox Infected and Mutoid Vermin: **Applied on Dev as archived options.** The 11e profiles and points use the source Chaos Space Marines sheets; Death Guard use follows the older Legends conversion for agreed casual games, not current official eligibility. (`655f2f5c`)
+
+## 2026-12-22
+
+Anonymous · Necrons · Cursed Circlet: **Applied on Dev.** The trigger requires the bearer's unit to lose a model to that enemy's shooting attacks. [Official December faction pack, p. 9](https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf#page=9). (`e7d3c27a`)
+
+OutbackSlayhouse · Chaos Knights · Knight Desecrator: **Applied on Dev.** Obsessive Ruthlessness is no longer limited to ranged attacks. [Official December faction pack](https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf). (`e7d3c27a`)

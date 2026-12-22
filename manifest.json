@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "IRONBUILT community datasets",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "datasets": [
     {
       "id": "gdf-2025",
@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.20-dev-grimaldus-chaplain",
+      "version": "2026.12.22-dev-reviewed-community-fixes",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/65f95e07867a010fa140c02a12a9a7c253e6cc53/datasets/wh40k-11e.json",
-      "sha256": "62c6c4ab1988f8dc0b28cd6814e3c36eee55963e2beae9324d545f49dfe55f53",
-      "bytes": 4967212
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/e7d3c27a839891bdd0871f64fc63747a808b0517/datasets/wh40k-11e.json",
+      "sha256": "5f299262b11a37d9f126022f9f249bc6bd139481ad47fcbfc787d1402ae8b564",
+      "bytes": 4967147
     },
     {
       "id": "wh40k-11e-legends",
