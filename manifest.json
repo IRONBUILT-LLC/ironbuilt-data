@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "IRONBUILT community datasets",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23T22:40:00Z",
   "datasets": [
     {
       "id": "gdf-2025",
@@ -100,9 +100,9 @@
     },
     {
       "id": "aos-4",
-      "version": "2026.12.16-selective-review3",
-      "bytes": 2487536,
-      "sha256": "270aba1b7e40f79fe84e7c2882ffa22f8fc501e88e4c0fe078f76927a41ddf36",
+      "version": "2026.12.23-variant-review4",
+      "bytes": 2490306,
+      "sha256": "3ead33dba69e28dcf84a0f30042959c87cfebcfa585d370fbb1f3236315252e5",
       "encoding": "gzip",
       "name": "Age of Sigmar",
       "game": "aos",
@@ -110,8 +110,8 @@
       "schema": 1,
       "kind": "catalogue-system",
       "devOnly": true,
-      "provenance": "Unofficial community-derived Age of Sigmar 4th edition. Includes selected, source-verified December 2026 matched-play points, Scorched Earth, and Skryre regiment corrections. Not a full December rules refresh.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/91ffb403added6ae871a209d01a4fa64a37546fc/datasets/aos-4.json.gz"
+      "provenance": "Unofficial community-derived Age of Sigmar 4th edition. Selected December matched-play corrections, including reviewed Army of Renown and Scourge of Aqshy profile prices and earlier Scorched Earth/Skryre rules corrections. Not a full December rules refresh.",
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/25cdd9bd7643a086551e1a8be72374a31426702c/datasets/aos-4.json.gz"
     },
     {
       "id": "killteam-2024",
