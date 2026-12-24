@@ -1,6 +1,6 @@
 {
   "id": "aos-4",
-  "version": "2026.12.23-variant-review4",
+  "version": "2026.12.24-battletome-reference5",
   "sourceRevision": "6909c1401ee52c63b5187a7c2d00fb34190479bd",
   "documents": 135,
   "armies": [
@@ -103,11 +103,11 @@
     "Sylvaneth - Soulpod Guardians",
     "Sylvaneth - The Evergreen Hunt"
   ],
-  "bytes": 28122393,
-  "sha256": "7d1a035aa7440468de4b71fc761fe892bb2dee34e3df51cb949d5a45a638b730",
+  "bytes": 28137268,
+  "sha256": "a5473dba9d80319dfe96c8f2bc3ff5a17bedf78330d85f9daec697f6b2670def",
   "gzip": {
-    "bytes": 2490306,
-    "sha256": "3ead33dba69e28dcf84a0f30042959c87cfebcfa585d370fbb1f3236315252e5"
+    "bytes": 2491573,
+    "sha256": "ec4bfba546d74c6fe3efa47df4f33872c1243a0251820be6b73be393ace675c7"
   },
   "officialCorrections": {
     "id": "aos-october-2026",
@@ -589,6 +589,24 @@
         "fff3-aed4-cd0f-ba1f"
       ],
       "scope": "Exact shared-entry clone prices, independently printed Aqshy and selected alternate-size profiles. No changes to Legends, rules, entry eligibility, points modifiers, or other games."
+    },
+    "decemberBattletomeReference": {
+      "source": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf",
+      "sha256": "9813c46e3760ffdcaa88c931da1c8aa71ff8c36c245ed9b1e7b96e1795311c5a",
+      "pages": [
+        14,
+        15,
+        18,
+        19,
+        60
+      ],
+      "scope": "Reference-only factual battle profiles and prices; no changed native rules graph.",
+      "khazaliteProfiles": 35,
+      "khazaliteSetup": 19,
+      "seraphonProfiles": 36,
+      "seraphonSetup": 19
     }
-  }
+  },
+  "previousGzipSha256": "3ead33dba69e28dcf84a0f30042959c87cfebcfa585d370fbb1f3236315252e5",
+  "documentsSha256Unchanged": "80db60b63b15dd62b3e3bb26d1865c45981f6b16b98212c1d025ed4760fdec91"
 }
