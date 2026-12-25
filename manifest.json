@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "IRONBUILT community datasets",
-  "updated": "2026-12-24T04:24:00Z",
+  "updated": "2026-12-25T22:44:19Z",
   "datasets": [
     {
       "id": "gdf-2025",
@@ -146,11 +146,11 @@
       "game": "wh40k",
       "edition": "11e",
       "schema": 1,
-      "version": "2026.12.24-dev-lethal-surge",
+      "version": "2026.12.25-dev-daemon-bearers",
       "provenance": "Community-derived dataset, compiled and quality-checked by the community and provided for personal use. Warhammer 40,000 and all unit/faction names, rules, and points values are the intellectual property of Games Workshop. This is an unofficial, fan-made compilation - not affiliated with, licensed by, or endorsed by Games Workshop.",
-      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/b2f5c0dfaa7dd7b221a28384f51477a473e4152d/datasets/wh40k-11e.json",
-      "sha256": "7623fd6859cdd8c62dd15bfb68ba46be0a81c6c73aa7599d0b823474e98a80a3",
-      "bytes": 4967192
+      "url": "https://raw.githubusercontent.com/IRONBUILT-LLC/ironbuilt-data/1442d633f95110ce85ed0f40356040d708e05877/datasets/wh40k-11e.json",
+      "sha256": "84b4ee98a6a6612335939ac60d936be2acbd652029389479b6dda673f10495f2",
+      "bytes": 4967290
     },
     {
       "id": "wh40k-11e-legends",
